@@ -1,0 +1,27 @@
+# Streamlit App Requirements
+# Core dependencies for Streamlit RAG application
+
+# Frontend
+streamlit==1.28.1
+streamlit-chat==0.1.1
+
+# Vector Database & ML
+faiss-cpu==1.7.4
+numpy==1.24.3
+scipy==1.11.1
+
+# Text processing and embeddings
+sentence-transformers==2.7.0
+torch==2.4.0
+transformers==4.45.0
+
+# Document processing
+PyPDF2==3.0.1
+python-docx==0.8.11
+
+# LLM & Chains
+openai>=1.0.0
+langchain==0.0.339
+
+# Utilities
+python-dotenv==1.0.0
